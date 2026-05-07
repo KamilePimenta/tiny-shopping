@@ -1,0 +1,20 @@
+<section class="sys-store-cart">
+  <h2 class="sys-store-cart__title">Seu Carrinho</h2>
+  @if (_cartState.items().length > 0) {
+    <ul class="sys-store-cart__list">
+      @for (item of _cartState.items(); track $index) {
+        <li class="sys-store-cart__item">
+          <span>{{ item.name }} - R$ {{ item.price }}</span>
+          <app-button-icon
+            [mode]="'cancel'"
+            [text]="'X'"
+            (clickEvent)="handleRemove($index)"
+          ></app-button-icon>
+        </li>
+      }
+    </ul>
+    <h3 class="sys-store-cart__total">Total: R$ {{ _cartState.total() | currency: 'BRL' }}</h3>
+  } @else {
+    <p>O carrinho está vazio. Que tal levar um monitor hoje? 😉</p>
+  }
+</section>

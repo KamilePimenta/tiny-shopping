@@ -1,0 +1,10 @@
+<button
+  [id]="customId"
+  class="sys-button"
+  [ngClass]="[mode, isDisabled ? 'disabled' : '', isLoading ? 'loading' : '']"
+  type="button"
+  [disabled]="isDisabled"
+  (click)="clickEvent.emit()"
+>
+  {{ text }}
+</button>

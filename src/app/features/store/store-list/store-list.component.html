@@ -1,0 +1,12 @@
+<section class="sys-store-list">
+  <h2 class="sys-store-list__title">Produtos Disponíveis</h2>
+  <div class="sys-store-list__grid">
+    @if ($products | async; as products) {
+      @for (p of products; track p.id) {
+        <app-card-product [product]="p" (purchaseEvent)="handlePurchase($event)"></app-card-product>
+      }
+    } @else {
+      <p>Carregando produtos...</p>
+    }
+  </div>
+</section>

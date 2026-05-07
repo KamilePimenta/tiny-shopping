@@ -1,0 +1,58 @@
+.sys-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 180px;
+  height: 48px;
+  padding: 12px 16px;
+  font-size: 16px;
+  letter-spacing: 2px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+
+  &.primary {
+    background-color: #4f39f6;
+    color: #fff;
+
+    &:hover {
+      background-color: #604cfd;
+    }
+
+    &:active {
+      background-color: #8a7bff;
+    }
+  }
+
+  &.secondary {
+    background-color: transparent;
+    color: #4f39f6;
+
+    &:hover {
+      color: #604cfd;
+    }
+
+    &:active {
+      color: #8a7bff;
+    }
+  }
+
+  &.cancel {
+    background-color: transparent;
+    color: #d33d3d;
+
+    &:hover {
+      color: #d14f4f;
+    }
+
+    &:active {
+      color: #ce5b5b;
+    }
+  }
+
+  &.disabled {
+    background-color: #9b9b9b;
+    color: #777;
+  }
+}

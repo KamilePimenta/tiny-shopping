@@ -1,0 +1,5 @@
+<div class="sys-product">
+  <span class="sys-product__title">{{ product.name }}</span>
+  <span class="sys-product__price">{{ product.price | currency: 'BRL' }}</span>
+  <app-button [text]="'Comprar'" (clickEvent)="handlePurchase()"></app-button>
+</div>

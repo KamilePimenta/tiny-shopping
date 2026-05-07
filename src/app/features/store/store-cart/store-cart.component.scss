@@ -1,0 +1,13 @@
+.sys-store-cart {
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  &__item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-bottom: 1px solid #eaeaea;
+  }
+}

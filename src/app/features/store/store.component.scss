@@ -1,0 +1,13 @@
+.sys-store {
+  width: 80vw;
+  padding: 80px;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  box-shadow: 0 0 16px rgba($color: #000000, $alpha: .2);
+  box-sizing: border-box;
+
+  &__buy {
+    display: flex;
+    gap: 40px;
+  }
+}

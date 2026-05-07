@@ -1,0 +1,15 @@
+<div class="sys-store">
+  <div class="sys-store__message">
+    @if (_cartState.message()) {
+      <div style="background: #d4edda; padding: 10px; border-radius: 5px; margin-bottom: 10px;">
+        ✅ {{ _cartState.message() }}
+      </div>
+    }
+  </div>
+
+  <div class="sys-store__buy">
+    <app-store-list></app-store-list>
+    <app-store-cart></app-store-cart>
+  </div>
+
+</div>
